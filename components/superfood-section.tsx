@@ -40,9 +40,9 @@ export default function SuperfoodSection() {
                 <div className="w-16 h-16 border-4 border-white rounded-full group-hover:scale-110 transition-transform duration-300"></div>
               </div>
             </div>
-            <h3 className="font-serif text-2xl font-bold text-amber-900 mb-4">Conscious</h3>
+            <h3 className="font-serif text-2xl font-bold text-amber-900 mb-4">All in One</h3>
             <p className="text-gray-600 leading-relaxed">
-              We go straight to the source, improving supply chains together with the local community
+              Increases Strength, Helps Lose Weight
             </p>
           </div>
 
@@ -61,9 +61,9 @@ export default function SuperfoodSection() {
                 </svg>
               </div>
             </div>
-            <h3 className="font-serif text-2xl font-bold text-amber-900 mb-4">Nutritious</h3>
+            <h3 className="font-serif text-2xl font-bold text-amber-900 mb-4">Indian Heritage</h3>
             <p className="text-gray-600 leading-relaxed">
-              We find plant-based products that are Non-GMO, gluten free, low in fat and low in calories
+              Indian Heritage Food transformed into a Tasty snack
             </p>
           </div>
 
